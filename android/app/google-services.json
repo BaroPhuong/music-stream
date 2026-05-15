@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "943653678150",
+    "project_id": "music-stream-75c87",
+    "storage_bucket": "music-stream-75c87.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:943653678150:android:f8ebc7f6bb80d804446e47",
+        "android_client_info": {
+          "package_name": "com.example.music_stream"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAg3wlha6tWTnqWf_V-MSpoZsmm0lNdYDg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
